@@ -1,0 +1,18 @@
+﻿Compiling mst/mst.pyx because it changed.
+Compiling rng/rng.pyx because it changed.
+Compiling rng/fst/fstree.pyx because it changed.
+[1/3] Cythonizing mst/mst.pyx
+[2/3] Cythonizing rng/fst/fstree.pyx
+[3/3] Cythonizing rng/rng.pyx
+running build_ext
+building 'mst.mst' extension
+.\env\Scripts\python.exe : error: Microsoft Visual C++ 14.0 or greater is 
+required. Get it with "Microsoft C++ Build Tools": 
+https://visualstudio.microsoft.com/visual-cpp-build-tools/
+No linha:1 caractere:1
++ .\env\Scripts\python.exe setup.py build_ext --inplace > build_log_5.t ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (error: Microsof...pp-build-tools/:St 
+   ring) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

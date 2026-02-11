@@ -19,6 +19,8 @@ from libc.stdlib cimport malloc, free
 
 import heapq
 
+from common cimport DTYPE_t, ITYPE_t, int32_or_int64
+
 include '../parameters.pxi'
 
 @cython.boundscheck(False)
@@ -566,7 +568,7 @@ cdef _split_mst(data, nn_distances, knn, mpts, self_edges):
 @cython.wraparound(False)
 @cython.nonecheck(False)
 @cython.initializedcheck(False)
-cpdef prim(DTYPE_t[:, :] data, DTYPE_t[:] core_distances, np.int64_t self_edges):
+cpdef prim(DTYPE_t[:, :] data, DTYPE_t[:] core_distances, long long self_edges):
     return _prim(data, core_distances, self_edges)
 
 
@@ -597,8 +599,8 @@ cpdef split_mst(data, nn_distances, knn, mpts, self_edges):
 @cython.boundscheck(False)
 @cython.wraparound(False)
 @cython.nonecheck(False)
-@cython.initializedcheck(False)
-cdef DTYPE_t euclidean_local(DTYPE_t[:] v1, DTYPE_t[:] v2):
+@cython.cdivision(True)
+cdef DTYPE_t euclidean(np.ndarray[DTYPE_t, ndim=1] v1, np.ndarray[DTYPE_t, ndim=1] v2):
     cdef ITYPE_t i, m
     cdef DTYPE_t d = 0.0
     m = v1.shape[0]

@@ -1,0 +1,340 @@
+﻿.\env\Scripts\python.exe : 
+No linha:1 caractere:1
++ .\env\Scripts\python.exe setup.py build_ext --inplace > build_log.txt ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Error compiling Cython file:
+------------------------------------------------------------
+...
+DTYPE = np.float64
+ctypedef np.float64 DTYPE_t
+         ^
+------------------------------------------------------------
+mst\../parameters.pxi:2:9: 'float64' is not a type identifier
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+DTYPE = np.float64
+ctypedef np.float64 DTYPE_t
+
+ITYPE = np.int64
+ctypedef np.int64 ITYPE_t
+         ^
+------------------------------------------------------------
+mst\../parameters.pxi:5:9: 'int64' is not a type identifier
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+ITYPE = np.int64
+ctypedef np.int64 ITYPE_t
+
+# Fused type for int32 and int64
+ctypedef fused int32_or_int64:
+    np.int32
+    ^
+------------------------------------------------------------
+mst\../parameters.pxi:9:4: 'int32' is not a type identifier
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+ctypedef np.int64 ITYPE_t
+
+# Fused type for int32 and int64
+ctypedef fused int32_or_int64:
+    np.int32
+    np.int64
+    ^
+------------------------------------------------------------
+mst\../parameters.pxi:10:4: 'int64' is not a type identifier
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+ctypedef np.int64 ITYPE_t
+
+# Fused type for int32 and int64
+ctypedef fused int32_or_int64:
+    np.int32
+    np.int64
+    ^
+------------------------------------------------------------
+mst\../parameters.pxi:10:4: Type specified multiple times
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+@cython.boundscheck(False)
+@cython.wraparound(False)
+@cython.nonecheck(False)
+@cython.initializedcheck(False)
+cpdef prim(DTYPE_t[:, :] data, DTYPE_t[:] core_distances, np.int64 self_edges):
+                                                          ^
+------------------------------------------------------------
+mst\mst.pyx:569:58: 'int64' is not a type identifier
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+    cdef FibonacciHeap heap
+    cdef FibonacciNode* nodes = <FibonacciNode*> malloc(n * sizeof(FibonacciNode))
+
+    for i in xrange(n):
+        initialize_node(&nodes[i], i)
+                              ^
+------------------------------------------------------------
+mst\mst.pyx:227:30: Invalid index type 'ITYPE_t'
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+    cdef FibonacciNode *v
+    cdef FibonacciNode *current_neighbor
+
+    heap.min_node = NULL
+    insert_node(&heap, &nodes[n-1])
+                             ^
+------------------------------------------------------------
+mst\mst.pyx:233:29: Invalid index type '<error>'
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+        # retrieves the closest point to the tree.
+        current_point = v.index
+
+        # loops over the MST.
+        for i in xrange(mst_indptr[current_point], mst_indptr[current_point+1]):
+                                   ^
+------------------------------------------------------------
+mst\mst.pyx:250:35: Invalid index for memoryview specified, type ITYPE_t
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+        # retrieves the closest point to the tree.
+        current_point = v.index
+
+        # loops over the MST.
+        for i in xrange(mst_indptr[current_point], mst_indptr[current_point+1]):
+                                                                           ^
+------------------------------------------------------------
+mst\mst.pyx:250:75: Invalid index for memoryview specified, type <error>
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+        # retrieves the closest point to the tree.
+        current_point = v.index
+
+        # loops over the MST.
+        for i in xrange(mst_indptr[current_point], mst_indptr[current_point+1]):
+            current_neighbor = &nodes[mst_indices[i]]
+                                                  ^
+------------------------------------------------------------
+mst\mst.pyx:251:50: Invalid index for memoryview specified, type ITYPE_t
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+        # retrieves the closest point to the tree.
+        current_point = v.index
+
+        # loops over the MST.
+        for i in xrange(mst_indptr[current_point], mst_indptr[current_point+1]):
+            current_neighbor = &nodes[mst_indices[i]]
+                                     ^
+------------------------------------------------------------
+mst\mst.pyx:251:37: Invalid index type '<error>'
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+                    nearest_distances[current_neighbor.index] = d
+                    nearest_points[current_neighbor.index] = current_point
+
+        # loop over kNNG and removes edges that won't be needed anymore.
+        for i in xrange(knng_indptr[current_point], knng_indptr[current_point+1]):
+                                    ^
+------------------------------------------------------------
+mst\mst.pyx:275:36: Invalid index for memoryview specified, type ITYPE_t
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+                    nearest_distances[current_neighbor.index] = d
+                    nearest_points[current_neighbor.index] = current_point
+
+        # loop over kNNG and removes edges that won't be needed anymore.
+        for i in xrange(knng_indptr[current_point], knng_indptr[current_point+1]):
+                                                                             ^
+------------------------------------------------------------
+mst\mst.pyx:275:77: Invalid index for memoryview specified, type <error>
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+                    nearest_distances[current_neighbor.index] = d
+                    nearest_points[current_neighbor.index] = current_point
+
+        # loop over kNNG and removes edges that won't be needed anymore.
+        for i in xrange(knng_indptr[current_point], knng_indptr[current_point+1]):
+            current_neighbor = &nodes[knng_indices[i]]
+                                                   ^
+------------------------------------------------------------
+mst\mst.pyx:276:51: Invalid index for memoryview specified, type ITYPE_t
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+                    nearest_distances[current_neighbor.index] = d
+                    nearest_points[current_neighbor.index] = current_point
+
+        # loop over kNNG and removes edges that won't be needed anymore.
+        for i in xrange(knng_indptr[current_point], knng_indptr[current_point+1]):
+            current_neighbor = &nodes[knng_indices[i]]
+                                     ^
+------------------------------------------------------------
+mst\mst.pyx:276:37: Invalid index type '<error>'
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+    cdef FibonacciHeap heap
+    cdef FibonacciNode* nodes = <FibonacciNode*> malloc(n * sizeof(FibonacciNode))
+
+    for i in xrange(n):
+        initialize_node(&nodes[i], i)
+                              ^
+------------------------------------------------------------
+mst\mst.pyx:347:30: Invalid index type 'ITYPE_t'
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+    cdef FibonacciNode *v
+    cdef FibonacciNode *current_neighbor
+
+    heap.min_node = NULL
+    insert_node(&heap, &nodes[n-1])
+                             ^
+------------------------------------------------------------
+mst\mst.pyx:353:29: Invalid index type '<error>'
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+        # retrieves the closest point to the tree.
+        current_point = v.index
+
+        # loop over kNNG and removes edges that won't be needed anymore.
+        for i in xrange(indptr[current_point], indptr[current_point+1]):
+                               ^
+------------------------------------------------------------
+mst\mst.pyx:370:31: Invalid index for memoryview specified, type ITYPE_t
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+        # retrieves the closest point to the tree.
+        current_point = v.index
+
+        # loop over kNNG and removes edges that won't be needed anymore.
+        for i in xrange(indptr[current_point], indptr[current_point+1]):
+                                                                   ^
+------------------------------------------------------------
+mst\mst.pyx:370:67: Invalid index for memoryview specified, type <error>
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+        current_point = v.index
+
+        # loop over kNNG and removes edges that won't be needed anymore.
+        for i in xrange(indptr[current_point], indptr[current_point+1]):
+
+            current_neighbor = &nodes[indices[i]]
+                                              ^
+------------------------------------------------------------
+mst\mst.pyx:372:46: Invalid index for memoryview specified, type ITYPE_t
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+        current_point = v.index
+
+        # loop over kNNG and removes edges that won't be needed anymore.
+        for i in xrange(indptr[current_point], indptr[current_point+1]):
+
+            current_neighbor = &nodes[indices[i]]
+                                     ^
+------------------------------------------------------------
+mst\mst.pyx:372:37: Invalid index type '<error>'
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+        # attaches current_point and marks it as attached.
+        attached[current_point] = 1
+
+        # loops over the MST.
+        for i in xrange(indptr[current_point], indptr[current_point+1]):
+                               ^
+------------------------------------------------------------
+mst\mst.pyx:458:31: Invalid index for memoryview specified, type ITYPE_t
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+        # attaches current_point and marks it as attached.
+        attached[current_point] = 1
+
+        # loops over the MST.
+        for i in xrange(indptr[current_point], indptr[current_point+1]):
+                                                                   ^
+------------------------------------------------------------
+mst\mst.pyx:458:67: Invalid index for memoryview specified, type <error>
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+        # attaches current_point and marks it as attached.
+        attached[current_point] = 1
+
+        # loops over the MST.
+        for i in xrange(indptr[current_point], indptr[current_point+1]):
+            neighbor = indices[i]
+                               ^
+------------------------------------------------------------
+mst\mst.pyx:459:31: Invalid index for memoryview specified, type ITYPE_t
+Compiling mst/mst.pyx because it changed.
+Compiling rng/rng.pyx because it changed.
+Compiling rng/fst/fstree.pyx because it changed.
+[1/3] Cythonizing mst/mst.pyx
+Traceback (most recent call last):
+  File "D:\GitHub\coresg\setup.py", line 26, in <module>
+    ext_modules=cythonize(extensions, include_path = [numpy.get_include()], annotate=True)
+  File "D:\GitHub\coresg\env\Lib\site-packages\Cython\Build\Dependencies.py", line 1153, in cythonize
+    cythonize_one(*args)
+    ~~~~~~~~~~~~~^^^^^^^
+  File "D:\GitHub\coresg\env\Lib\site-packages\Cython\Build\Dependencies.py", line 1297, in 
+cythonize_one
+    raise CompileError(None, pyx_file)
+Cython.Compiler.Errors.CompileError: mst/mst.pyx

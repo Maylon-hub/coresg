@@ -12,12 +12,14 @@ from libc.math cimport INFINITY
 from libc.math cimport sqrt
 from libc.stdlib cimport malloc, free
 
-from libc.math cimport abs as cabs
+from libc.stdlib cimport abs as cabs
 
 from scipy.sparse import csr_matrix
 
-from fst.fstree import FairSplitTree, FairSplitTreeNode
-from fst.fstree cimport FairSplitTree, FairSplitTreeNode
+from rng.fst.fstree import FairSplitTree, FairSplitTreeNode
+from rng.fst.fstree cimport FairSplitTree, FairSplitTreeNode
+
+from common cimport DTYPE_t, ITYPE_t
 
 include '../parameters.pxi'
 
@@ -415,7 +417,7 @@ cdef DTYPE_t node_distances(FairSplitTreeNode node_a, FairSplitTreeNode node_b):
 @cython.wraparound(False)
 @cython.nonecheck(False)
 @cython.initializedcheck(False)
-cdef DTYPE_t euclidean(np.ndarray[np.float64_t, ndim=1] v1, np.ndarray[np.float64_t, ndim=1] v2):
+cdef DTYPE_t euclidean(np.ndarray[double, ndim=1] v1, np.ndarray[double, ndim=1] v2):
     cdef ITYPE_t i, m
     cdef DTYPE_t d = 0.0
     m = v1.shape[0]

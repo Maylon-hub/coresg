@@ -1,0 +1,23 @@
+﻿**********************************************************************
+** Visual Studio 2026 Developer Command Prompt v18.3.0
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x64'
+running build_ext
+building 'mst.mst' extension
+creating build\temp.win-amd64-cpython-313\Release\mst
+"D:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\VC\Tools\MSVC\14.50.35717\bin\HostX86\x64\cl.exe" /c /nologo /O2 /W3 /GL /DNDEBUG /MD -ID:\GitHub\coresg\env\include "-ID:\Program Files\Python313\include" "-ID:\Program Files\Python313\Include" "-ID:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\VC\Tools\MSVC\14.50.35717\include" "-ID:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\VC\Auxiliary\VS\include" "-IC:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt" "-ID:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\VC\Tools\MSVC\14.50.35717\include" "-ID:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\VC\Auxiliary\VS\include" "-IC:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt" /Tcmst/mst.c /Fobuild\temp.win-amd64-cpython-313\Release\mst\mst.obj -ffast-math
+cmd.exe : cl : Linha de comando warning D9002 : ignorando opção desconhecida 
+'-ffast-math'
+No linha:1 caractere:1
++ & cmd /c "call `"D:\Program Files (x86)\Microsoft Visual Studio\18\Bu ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (cl : Linha de c...a '-ffast-math':St 
+   ring) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+mst.c
+mst/mst.c(1141): fatal error C1083: Não é possível abrir arquivo incluir: 'numpy/arrayobject.h': No such file or directory
+error: command 'D:\\Program Files (x86)\\Microsoft Visual 
+Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX86\\x64\\cl.exe' 
+failed with exit code 2

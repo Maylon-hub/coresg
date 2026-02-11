@@ -1,0 +1,11 @@
+services:
+  coresg:
+    build: .
+    volumes:
+      # Mount data directory so you can provide inputs
+      - ./data:/app/data
+      # Mount plots/figures so you can extract outputs
+      - ./plots/figures:/app/plots/figures
+      # Mount results file to persist them
+      - ./handl-core-dataset.results:/app/handl-core-dataset.results
+    command: tail -f /dev/null

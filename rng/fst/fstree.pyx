@@ -11,7 +11,7 @@ include '../../parameters.pxi'
 
 cdef class FairSplitTree:
 
-    cdef FairSplitTreeNode root
+    # cdef FairSplitTreeNode root # defined in pxd
 
     def __init__(
         self, 
@@ -95,16 +95,11 @@ cdef class FairSplitTree:
 
 
 cdef class FairSplitTreeNode:
-
-    cdef np.ndarray points
-    cdef FairSplitTreeNode l, r
-    cdef np.float64_t diameter
-    cdef np.ndarray center
-    cdef bint leaf
+    # fields defined in pxd
 
     def __init__(
         self, 
-        np.ndarray[np.int64_t, ndim=1] points):
+        np.ndarray[long long, ndim=1] points):
         
         self.points = points
         self.l = None
@@ -118,7 +113,7 @@ cdef class FairSplitTreeNode:
 @cython.wraparound(False)
 @cython.nonecheck(False)
 @cython.initializedcheck(False)
-cdef DTYPE_t euclidean(np.ndarray[np.float64_t, ndim=1] v1, np.ndarray[np.float64_t, ndim=1] v2):
+cdef DTYPE_t euclidean(np.ndarray[double, ndim=1] v1, np.ndarray[double, ndim=1] v2):
     cdef ITYPE_t i, m
     cdef DTYPE_t d = 0.0
     m = v1.shape[0]

@@ -1,0 +1,392 @@
+﻿.\env\Scripts\python.exe : 
+No linha:1 caractere:1
++ .\env\Scripts\python.exe setup.py build_ext --inplace > build_log_3.t ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Error compiling Cython file:
+------------------------------------------------------------
+...
+DTYPE = np.float64
+ctypedef double DTYPE_t
+^
+------------------------------------------------------------
+rng\fst\../../parameters.pxi:2:0: 'DTYPE_t' redeclared 
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+DTYPE = np.float64
+ctypedef double DTYPE_t
+^
+------------------------------------------------------------
+.\rng\fst\../../parameters.pxi:2:0: Previous declaration is here
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+DTYPE = np.float64
+ctypedef double DTYPE_t
+ctypedef np.float64_t DTYPE_t_deprecated
+^
+------------------------------------------------------------
+rng\fst\../../parameters.pxi:3:0: 'DTYPE_t_deprecated' redeclared 
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+DTYPE = np.float64
+ctypedef double DTYPE_t
+ctypedef np.float64_t DTYPE_t_deprecated
+^
+------------------------------------------------------------
+.\rng\fst\../../parameters.pxi:3:0: Previous declaration is here
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+DTYPE = np.float64
+ctypedef double DTYPE_t
+ctypedef np.float64_t DTYPE_t_deprecated
+
+ITYPE = np.int64
+ctypedef long long ITYPE_t
+^
+------------------------------------------------------------
+rng\fst\../../parameters.pxi:6:0: 'ITYPE_t' redeclared 
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+DTYPE = np.float64
+ctypedef double DTYPE_t
+ctypedef np.float64_t DTYPE_t_deprecated
+
+ITYPE = np.int64
+ctypedef long long ITYPE_t
+^
+------------------------------------------------------------
+.\rng\fst\../../parameters.pxi:6:0: Previous declaration is here
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+ITYPE = np.int64
+ctypedef long long ITYPE_t
+
+# Fused type for int32 and int64
+ctypedef fused int32_or_int64:
+^
+------------------------------------------------------------
+rng\fst\../../parameters.pxi:9:0: 'int32_or_int64' redeclared 
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+ITYPE = np.int64
+ctypedef long long ITYPE_t
+
+# Fused type for int32 and int64
+ctypedef fused int32_or_int64:
+^
+------------------------------------------------------------
+.\rng\fst\../../parameters.pxi:9:0: Previous declaration is here
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+include '../../parameters.pxi'
+
+cdef class FairSplitTree:
+
+    cdef FairSplitTreeNode root
+                           ^
+------------------------------------------------------------
+rng\fst\fstree.pyx:14:27: C attributes cannot be added in implementation part of 
+extension type defined in a pxd
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+include '../../parameters.pxi'
+
+cdef class FairSplitTree:
+
+    cdef FairSplitTreeNode root
+                           ^
+------------------------------------------------------------
+rng\fst\fstree.pyx:14:27: 'root' redeclared 
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+include '../../parameters.pxi'
+
+cdef class FairSplitTree:
+
+    cdef FairSplitTreeNode root
+                           ^
+------------------------------------------------------------
+.\rng\fst\fstree.pxd:10:27: Previous declaration is here
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+                node.leaf = True
+
+
+cdef class FairSplitTreeNode:
+
+    cdef np.ndarray points
+                    ^
+------------------------------------------------------------
+rng\fst\fstree.pyx:99:20: C attributes cannot be added in implementation part of 
+extension type defined in a pxd
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+                node.leaf = True
+
+
+cdef class FairSplitTreeNode:
+
+    cdef np.ndarray points
+                    ^
+------------------------------------------------------------
+rng\fst\fstree.pyx:99:20: 'points' redeclared 
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+        np.ndarray[DTYPE_t, ndim=1] core_distances)
+
+
+cdef class FairSplitTreeNode:
+
+    cdef np.ndarray points
+                    ^
+------------------------------------------------------------
+.\rng\fst\fstree.pxd:20:20: Previous declaration is here
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+
+cdef class FairSplitTreeNode:
+
+    cdef np.ndarray points
+    cdef FairSplitTreeNode l, r
+                           ^
+------------------------------------------------------------
+rng\fst\fstree.pyx:100:27: C attributes cannot be added in implementation part of 
+extension type defined in a pxd
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+
+cdef class FairSplitTreeNode:
+
+    cdef np.ndarray points
+    cdef FairSplitTreeNode l, r
+                           ^
+------------------------------------------------------------
+rng\fst\fstree.pyx:100:27: 'l' redeclared 
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+
+cdef class FairSplitTreeNode:
+
+    cdef np.ndarray points
+    cdef FairSplitTreeNode l, r
+                           ^
+------------------------------------------------------------
+.\rng\fst\fstree.pxd:21:27: Previous declaration is here
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+
+cdef class FairSplitTreeNode:
+
+    cdef np.ndarray points
+    cdef FairSplitTreeNode l, r
+                              ^
+------------------------------------------------------------
+rng\fst\fstree.pyx:100:30: C attributes cannot be added in implementation part of 
+extension type defined in a pxd
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+
+cdef class FairSplitTreeNode:
+
+    cdef np.ndarray points
+    cdef FairSplitTreeNode l, r
+                              ^
+------------------------------------------------------------
+rng\fst\fstree.pyx:100:30: 'r' redeclared 
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+
+cdef class FairSplitTreeNode:
+
+    cdef np.ndarray points
+    cdef FairSplitTreeNode l, r
+                              ^
+------------------------------------------------------------
+.\rng\fst\fstree.pxd:21:30: Previous declaration is here
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+cdef class FairSplitTreeNode:
+
+    cdef np.ndarray points
+    cdef FairSplitTreeNode l, r
+    cdef double diameter
+                ^
+------------------------------------------------------------
+rng\fst\fstree.pyx:101:16: C attributes cannot be added in implementation part of 
+extension type defined in a pxd
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+cdef class FairSplitTreeNode:
+
+    cdef np.ndarray points
+    cdef FairSplitTreeNode l, r
+    cdef double diameter
+                ^
+------------------------------------------------------------
+rng\fst\fstree.pyx:101:16: 'diameter' redeclared 
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+cdef class FairSplitTreeNode:
+
+    cdef np.ndarray points
+    cdef FairSplitTreeNode l, r
+    cdef double diameter
+                ^
+------------------------------------------------------------
+.\rng\fst\fstree.pxd:22:16: Previous declaration is here
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+cdef class FairSplitTreeNode:
+
+    cdef np.ndarray points
+    cdef FairSplitTreeNode l, r
+    cdef double diameter
+    cdef np.ndarray center
+                    ^
+------------------------------------------------------------
+rng\fst\fstree.pyx:102:20: C attributes cannot be added in implementation part of 
+extension type defined in a pxd
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+cdef class FairSplitTreeNode:
+
+    cdef np.ndarray points
+    cdef FairSplitTreeNode l, r
+    cdef double diameter
+    cdef np.ndarray center
+                    ^
+------------------------------------------------------------
+rng\fst\fstree.pyx:102:20: 'center' redeclared 
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+cdef class FairSplitTreeNode:
+
+    cdef np.ndarray points
+    cdef FairSplitTreeNode l, r
+    cdef double diameter
+    cdef np.ndarray center
+                    ^
+------------------------------------------------------------
+.\rng\fst\fstree.pxd:23:20: Previous declaration is here
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+    cdef np.ndarray points
+    cdef FairSplitTreeNode l, r
+    cdef double diameter
+    cdef np.ndarray center
+    cdef bint leaf
+              ^
+------------------------------------------------------------
+rng\fst\fstree.pyx:103:14: C attributes cannot be added in implementation part of 
+extension type defined in a pxd
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+    cdef np.ndarray points
+    cdef FairSplitTreeNode l, r
+    cdef double diameter
+    cdef np.ndarray center
+    cdef bint leaf
+              ^
+------------------------------------------------------------
+rng\fst\fstree.pyx:103:14: 'leaf' redeclared 
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+    cdef np.ndarray points
+    cdef FairSplitTreeNode l, r
+    cdef double diameter
+    cdef np.ndarray center
+    cdef bint leaf
+              ^
+------------------------------------------------------------
+.\rng\fst\fstree.pxd:24:14: Previous declaration is here
+Compiling rng/rng.pyx because it changed.
+Compiling rng/fst/fstree.pyx because it depends on rng/fst/fstree.pxd.
+[1/2] Cythonizing rng/rng.pyx
+[2/2] Cythonizing rng/fst/fstree.pyx
+Traceback (most recent call last):
+  File "D:\GitHub\coresg\setup.py", line 26, in <module>
+    ext_modules=cythonize(extensions, include_path = [numpy.get_include(), '.'], 
+annotate=True)
+  File "D:\GitHub\coresg\env\Lib\site-packages\Cython\Build\Dependencies.py", 
+line 1153, in cythonize
+    cythonize_one(*args)
+    ~~~~~~~~~~~~~^^^^^^^
+  File "D:\GitHub\coresg\env\Lib\site-packages\Cython\Build\Dependencies.py", 
+line 1297, in cythonize_one
+    raise CompileError(None, pyx_file)
+Cython.Compiler.Errors.CompileError: rng/fst/fstree.pyx

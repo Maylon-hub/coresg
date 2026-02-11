@@ -1,0 +1,12 @@
+﻿running build_ext
+building 'mst.mst' extension
+.\env\Scripts\python.exe : error: Microsoft Visual C++ 14.0 or greater is 
+required. Get it with "Microsoft C++ Build Tools": 
+https://visualstudio.microsoft.com/visual-cpp-build-tools/
+No linha:1 caractere:1
++ .\env\Scripts\python.exe setup.py build_ext --inplace > build_log_6.t ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (error: Microsof...pp-build-tools/:St 
+   ring) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

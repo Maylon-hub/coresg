@@ -3,6 +3,8 @@ cimport numpy as np
 
 cimport cython
 
+from common cimport DTYPE_t, DTYPE_t_deprecated, ITYPE_t
+
 include '../../parameters.pxi'
 
 cdef class FairSplitTree:
@@ -19,8 +21,8 @@ cdef class FairSplitTreeNode:
 
     cdef np.ndarray points
     cdef FairSplitTreeNode l, r
-    cdef np.float64_t diameter
+    cdef double diameter
     cdef np.ndarray center
     cdef bint leaf
 
-cdef DTYPE_t euclidean(np.ndarray[np.float64_t, ndim=1] v1, np.ndarray[np.float64_t, ndim=1] v2)
+cdef DTYPE_t euclidean(np.ndarray[double, ndim=1] v1, np.ndarray[double, ndim=1] v2)

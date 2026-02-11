@@ -1,0 +1,84 @@
+﻿.\env\Scripts\python.exe : warning: .\rng\fst\../../parameters.pxi:1:0: The 'IF' 
+statement is deprecated and will be removed in a future Cython version. Consider 
+using runtime conditions or C macros instead. See 
+https://github.com/cython/cython/issues/4310
+No linha:1 caractere:1
++ .\env\Scripts\python.exe setup.py build_ext --inplace > build_log_4.t ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (warning: .\rng\...hon/issues/4310:St 
+   ring) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+IF not defined(PARAMETERS_PXI_INCLUDED):
+       ^
+------------------------------------------------------------
+.\rng\fst\../../parameters.pxi:1:7: Compile-time name 'defined' not defined
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+IF not defined(PARAMETERS_PXI_INCLUDED):
+               ^
+------------------------------------------------------------
+.\rng\fst\../../parameters.pxi:1:15: Compile-time name 'PARAMETERS_PXI_INCLUDED' 
+not defined
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+IF not defined(PARAMETERS_PXI_INCLUDED):
+              ^
+------------------------------------------------------------
+.\rng\fst\../../parameters.pxi:1:14: Error in compile-time expression: TypeError: 
+'NoneType' object is not callable
+
+warning: rng\fst\../../parameters.pxi:1:0: The 'IF' statement is deprecated and 
+will be removed in a future Cython version. Consider using runtime conditions or 
+C macros instead. See https://github.com/cython/cython/issues/4310
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+IF not defined(PARAMETERS_PXI_INCLUDED):
+       ^
+------------------------------------------------------------
+rng\fst\../../parameters.pxi:1:7: Compile-time name 'defined' not defined
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+IF not defined(PARAMETERS_PXI_INCLUDED):
+               ^
+------------------------------------------------------------
+rng\fst\../../parameters.pxi:1:15: Compile-time name 'PARAMETERS_PXI_INCLUDED' 
+not defined
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+IF not defined(PARAMETERS_PXI_INCLUDED):
+              ^
+------------------------------------------------------------
+rng\fst\../../parameters.pxi:1:14: Error in compile-time expression: TypeError: 
+'NoneType' object is not callable
+
+Compiling mst/mst.pyx because it depends on mst\../parameters.pxi.
+Compiling rng/rng.pyx because it depends on rng\fst\../../parameters.pxi.
+Compiling rng/fst/fstree.pyx because it changed.
+[1/3] Cythonizing rng/fst/fstree.pyx
+Traceback (most recent call last):
+  File "D:\GitHub\coresg\setup.py", line 26, in <module>
+    ext_modules=cythonize(extensions, include_path = [numpy.get_include(), '.'], 
+annotate=True)
+  File "D:\GitHub\coresg\env\Lib\site-packages\Cython\Build\Dependencies.py", 
+line 1153, in cythonize
+    cythonize_one(*args)
+    ~~~~~~~~~~~~~^^^^^^^
+  File "D:\GitHub\coresg\env\Lib\site-packages\Cython\Build\Dependencies.py", 
+line 1297, in cythonize_one
+    raise CompileError(None, pyx_file)
+Cython.Compiler.Errors.CompileError: rng/fst/fstree.pyx

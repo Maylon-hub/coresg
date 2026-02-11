@@ -1,0 +1,6 @@
+Cython
+disjoint-set
+numpy
+scipy
+scikit-learn
+matplotlib

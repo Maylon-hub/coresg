@@ -1,0 +1,206 @@
+﻿.\env\Scripts\python.exe : 
+No linha:1 caractere:1
++ .\env\Scripts\python.exe setup.py build_ext --inplace > build_log_2.t ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Error compiling Cython file:
+------------------------------------------------------------
+...
+from libc.stdlib cimport abs as cabs
+
+from scipy.sparse import csr_matrix
+
+from fst.fstree import FairSplitTree, FairSplitTreeNode
+from fst.fstree cimport FairSplitTree, FairSplitTreeNode
+^
+------------------------------------------------------------
+rng\rng.pyx:20:0: 'fst\fstree.pxd' not found
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+from libc.stdlib cimport abs as cabs
+
+from scipy.sparse import csr_matrix
+
+from fst.fstree import FairSplitTree, FairSplitTreeNode
+from fst.fstree cimport FairSplitTree, FairSplitTreeNode
+^
+------------------------------------------------------------
+rng\rng.pyx:20:0: 'fst\fstree\FairSplitTree.pxd' not found
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+from libc.stdlib cimport abs as cabs
+
+from scipy.sparse import csr_matrix
+
+from fst.fstree import FairSplitTree, FairSplitTreeNode
+from fst.fstree cimport FairSplitTree, FairSplitTreeNode
+^
+------------------------------------------------------------
+rng\rng.pyx:20:0: 'fst\fstree\FairSplitTreeNode.pxd' not found
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+    @cython.wraparound(False)
+    @cython.nonecheck(False)
+    @cython.initializedcheck(False)
+    cdef void wspd(
+        self,
+        FairSplitTree fst,
+        ^
+------------------------------------------------------------
+rng\rng.pyx:111:8: 'FairSplitTree' is not a type identifier
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+    @cython.wraparound(False)
+    @cython.nonecheck(False)
+    @cython.initializedcheck(False)
+    cdef void find_pairs(
+        self,
+        FairSplitTreeNode node_a,
+        ^
+------------------------------------------------------------
+rng\rng.pyx:138:8: 'FairSplitTreeNode' is not a type identifier
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+    @cython.nonecheck(False)
+    @cython.initializedcheck(False)
+    cdef void find_pairs(
+        self,
+        FairSplitTreeNode node_a,
+        FairSplitTreeNode node_b,
+        ^
+------------------------------------------------------------
+rng\rng.pyx:139:8: 'FairSplitTreeNode' is not a type identifier
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+@cython.boundscheck(False)
+@cython.wraparound(False)
+@cython.nonecheck(False)
+@cython.initializedcheck(False)
+cdef bint separated(FairSplitTreeNode node_a, FairSplitTreeNode node_b):
+                    ^
+------------------------------------------------------------
+rng\rng.pyx:401:20: 'FairSplitTreeNode' is not a type identifier
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+@cython.boundscheck(False)
+@cython.wraparound(False)
+@cython.nonecheck(False)
+@cython.initializedcheck(False)
+cdef bint separated(FairSplitTreeNode node_a, FairSplitTreeNode node_b):
+                                              ^
+------------------------------------------------------------
+rng\rng.pyx:401:46: 'FairSplitTreeNode' is not a type identifier
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+@cython.boundscheck(False)
+@cython.wraparound(False)
+@cython.nonecheck(False)
+@cython.initializedcheck(False)
+@cython.cdivision(True)
+cdef DTYPE_t node_distances(FairSplitTreeNode node_a, FairSplitTreeNode node_b):
+                            ^
+------------------------------------------------------------
+rng\rng.pyx:410:28: 'FairSplitTreeNode' is not a type identifier
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+@cython.boundscheck(False)
+@cython.wraparound(False)
+@cython.nonecheck(False)
+@cython.initializedcheck(False)
+@cython.cdivision(True)
+cdef DTYPE_t node_distances(FairSplitTreeNode node_a, FairSplitTreeNode node_b):
+                                                      ^
+------------------------------------------------------------
+rng\rng.pyx:410:54: 'FairSplitTreeNode' is not a type identifier
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+                knn)
+
+            return
+
+        # Build Fair Split Tree
+        cdef FairSplitTree T = FairSplitTree(
+             ^
+------------------------------------------------------------
+rng\rng.pyx:60:13: 'FairSplitTree' is not a type identifier
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+        DTYPE_t[:] core_distances,
+        ITYPE_t[:, :] knn):
+
+        cdef list stack = [fst.root]
+
+        cdef FairSplitTreeNode node
+             ^
+------------------------------------------------------------
+rng\rng.pyx:118:13: 'FairSplitTreeNode' is not a type identifier
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+        ITYPE_t[:, :] knn):
+
+        cdef list stack_a = [node_a]
+        cdef list stack_b = [node_b]
+
+        cdef FairSplitTreeNode current_a
+             ^
+------------------------------------------------------------
+rng\rng.pyx:147:13: 'FairSplitTreeNode' is not a type identifier
+
+Error compiling Cython file:
+------------------------------------------------------------
+...
+
+        cdef list stack_a = [node_a]
+        cdef list stack_b = [node_b]
+
+        cdef FairSplitTreeNode current_a
+        cdef FairSplitTreeNode current_b
+             ^
+------------------------------------------------------------
+rng\rng.pyx:148:13: 'FairSplitTreeNode' is not a type identifier
+Compiling mst/mst.pyx because it changed.
+Compiling rng/rng.pyx because it changed.
+Compiling rng/fst/fstree.pyx because it changed.
+[1/3] Cythonizing mst/mst.pyx
+[2/3] Cythonizing rng/fst/fstree.pyx
+[3/3] Cythonizing rng/rng.pyx
+Traceback (most recent call last):
+  File "D:\GitHub\coresg\setup.py", line 26, in <module>
+    ext_modules=cythonize(extensions, include_path = [numpy.get_include()], 
+annotate=True)
+  File "D:\GitHub\coresg\env\Lib\site-packages\Cython\Build\Dependencies.py", 
+line 1153, in cythonize
+    cythonize_one(*args)
+    ~~~~~~~~~~~~~^^^^^^^
+  File "D:\GitHub\coresg\env\Lib\site-packages\Cython\Build\Dependencies.py", 
+line 1297, in cythonize_one
+    raise CompileError(None, pyx_file)
+Cython.Compiler.Errors.CompileError: rng/rng.pyx
